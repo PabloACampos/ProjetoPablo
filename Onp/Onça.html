@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onça-Pintada</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #925301fd;
+            color: #333;
+        }
+
+        h1,
+        h2,
+        p {
+            color: #ffffff;
+        }
+
+        .midia-container {
+            margin: 25px 0;
+            background: #000000;
+            padding: 15px;
+            border-radius: 20px;
+            box-shadow: 0 2px 5px rgba(10, 10, 10, 0.1);
+        }
+
+        video,
+        audio {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin-top: 10px;
+        }
+
+        .video-youtube {
+            position: relative;
+            padding-bottom: 30%;
+            height: 0;
+            overflow: hidden;
+            margin-top: 10px;
+        }
+
+        .video-youtube iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Onça-Pintada</h1>
+
+    <p>A <strong>onça-pintada</strong> é o maior felino do continente americano e o terceiro maior do mundo,
+        ficando atrás apenas do tigre e do leão. Também é conhecida por diversos nomes populares, como jaguar,
+        jaguaretê, canguçu e onça-preta (no caso dos indivíduos melânicos, que possuem a pelagem escura).</p>
+
+    <p>Historicamente, esse mamífero carnívoro habitava desde o sul dos Estados Unidos até o norte da Argentina.
+        No entanto, devido à perda de habitat e à caça, hoje está extinta em grande parte dessa área original — nos EUA,
+        por exemplo, desapareceu no início do século XX, havendo apenas relatos raros de avistamentos próximos à
+        fronteira
+        no Arizona.</p>
+
+    <div class="midia-container">
+        <h2>Registro em Vídeo</h2>
+        <video controls>
+            <source src="OnP.mp4" type="video/mp4">
+            <source src="mov_bbb.ogg" type="video/ogg">
+            Seu navegador não suporta a reprodução de vídeos HTML.
+        </video>
+    </div>
+
+    <div class="midia-container">
+        <h2>Som do Animal (Rosnado)</h2>
+        <audio controls>
+            <source src="RosnadodaOnP.ogg" type="audio/ogg">
+            <source src="RosnadodaOnP.mp3" type="audio/mpeg">
+            Seu navegador não suporta a reprodução de áudios HTML.
+        </audio>
+    </div>
+
+    <div class="midia-container">
+        <h2>Flagra no Pantanal (YouTube)</h2>
+        <div class="video-youtube">
+            <iframe width="880" height="495" src="https://www.youtube.com/embed/Agf4XJLNePw"
+                title="Onça-pintada ataca Catitu (porco do mato) na frente da câmera trap" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        </div>
+    </div>
+
+
+</body>
+
+</html>
