@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo de Damas - DIV</title>
+
+    <style>
+        body {
+            background-color: #eee5d5;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: #572d20;
+        }
+
+    
+        .padrao {
+            background: #b98258;
+            padding: 15px;
+            margin: 10px;
+        }
+
+     
+        .lado {
+            display: inline-block;
+            background: #572d20;
+            color: white;
+            padding: 20px;
+            margin: 5px;
+        }
+
+    
+        .centro {
+            background: #d6a477;
+            width: 200px;
+            margin: auto;
+            padding: 15px;
+        }
+
+    
+        .relativa {
+            position: relative;
+            left: 30px;
+            background: #a65c38;
+            color: white;
+            padding: 15px;
+            width: 150px;
+        }
+
+    
+        .area {
+            position: relative;
+            height: 100px;
+            background: #ddd;
+            margin: 15px;
+        }
+
+        .absoluta {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            background: #572d20;
+            color: white;
+            padding: 15px;
+        }
+
+        .fixa {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            background: #572d20;
+            color: white;
+            padding: 10px;
+        }
+
+        .tabuleiro {
+            display: grid;
+            grid-template-columns: repeat(4, 45px);
+            width: 180px;
+            margin: 20px auto;
+            border: 3px solid #572d20;
+        }
+
+        .casa {
+            width: 45px;
+            height: 45px;
+            background: #f5d7ad;
+        }
+
+        .escura {
+            background: #572d20;
+        }
+
+        .peca {
+            width: 30px;
+            height: 30px;
+            background: #222;
+            border-radius: 50%;
+            margin: 7px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Jogo de Damas</h1>
+    <p>Exemplos de posicionamento com DIV</p>
+
+    <h2>1 - Posicionamento padrão</h2>
+    <div class="padrao">
+        Tabuleiro de damas
+    </div>
+
+    <h2>2 - DIV lado a lado</h2>
+    <div class="lado">Peça preta</div>
+    <div class="lado">Peça branca</div>
+
+    <h2>3 - DIV centralizada</h2>
+    <div class="centro">
+        Tabuleiro centralizado
+    </div>
+
+    <h2>4 - Position Relative</h2>
+    <div class="relativa">
+        Peça deslocada
+    </div>
+
+    <h2>5 - Position Absolute</h2>
+    <div class="area">
+        <div class="absoluta">
+            Peça
+        </div>
+    </div>
+
+    <h2>6 - Exemplo de tabuleiro</h2>
+
+    <div class="tabuleiro">
+        <div class="casa escura"><div class="peca"></div></div>
+        <div class="casa"></div>
+        <div class="casa escura"><div class="peca"></div></div>
+        <div class="casa"></div>
+
+        <div class="casa"></div>
+        <div class="casa escura"><div class="peca"></div></div>
+        <div class="casa"></div>
+        <div class="casa escura"><div class="peca"></div></div>
+
+        <div class="casa escura"></div>
+        <div class="casa"></div>
+        <div class="casa escura"></div>
+        <div class="casa"></div>
+
+        <div class="casa"></div>
+        <div class="casa escura"></div>
+        <div class="casa"></div>
+        <div class="casa escura"></div>
+    </div>
+
+    <div class="fixa">
+        Jogo de Damas
+    </div>
+
+</body>
+</html>

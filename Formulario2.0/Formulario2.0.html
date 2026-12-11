@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro para Vaga de Emprego</title>
+    <link rel="stylesheet" href="Basico.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Formulário de Vaga de Emprego</h1>
+        
+        <form action="#" method="POST">
+            
+            <div class="grupo">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+            </div>
+
+            <div class="grupo">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com">
+            </div>
+
+            <div class="grupo">
+                <label for="senha">Senha de Acesso:</label>
+                <input type="password" id="senha" name="senha">
+            </div>
+
+            <div class="grupo">
+                <label for="tel">Telefone / WhatsApp:</label>
+                <input type="tel" id="tel" name="tel" placeholder="(00) 00000-0000">
+            </div>
+
+            <div class="grupo">
+                <label for="nascimento">Data de Nascimento:</label>
+                <input type="date" id="nascimento" name="nascimento">
+            </div>
+
+            <div class="grupo">
+                <label for="horario">Melhor Horário para Contato:</label>
+                <input type="time" id="horario" name="horario">
+            </div>
+
+            <div class="grupo">
+                <label for="data-hora">Data e Hora da Entrevista:</label>
+                <input type="datetime-local" id="data-hora" name="data_hora">
+            </div>
+
+            <div class="grupo">
+                <label for="mes">Mês de Disponibilidade:</label>
+                <input type="month" id="mes" name="mes">
+            </div>
+
+            <div class="grupo">
+                <label for="semana">Semana de Preferência:</label>
+                <input type="week" id="semana" name="semana">
+            </div>
+
+            <div class="grupo">
+                <label for="idade">Idade:</label>
+                <input type="number" id="idade" name="idade" min="18" max="70">
+            </div>
+
+            <div class="grupo">
+                <label for="busca">Pesquisar Vaga:</label>
+                <input type="search" id="busca" name="busca" placeholder="Digite o cargo...">
+            </div>
+
+            <div class="grupo">
+                <label for="portfolio">Link do LinkedIn ou Portfólio:</label>
+                <input type="url" id="portfolio" name="portfolio" placeholder="https://...">
+            </div>
+
+            <div class="grupo">
+                <label for="cor">Cor Favorita para Crachá:</label>
+                <input type="color" id="cor" name="cor">
+            </div>
+
+            <div class="grupo">
+                <label for="experiencia">Nível de Experiência:</label>
+                <input type="range" id="experiencia" name="experiencia" min="1" max="10">
+            </div>
+
+            <div class="grupo">
+                <label for="curriculo">Anexar Currículo (PDF/Word):</label>
+                <input type="file" id="curriculo" name="curriculo">
+            </div>
+
+            <div class="grupo">
+                <label>Turno Desejado:</label>
+                <input type="radio" id="manha" name="turno" value="manha">
+                <label for="manha" class="inline">Manhã</label>
+                <input type="radio" id="tarde" name="turno" value="tarde">
+                <label for="tarde" class="inline">Tarde</label>
+            </div>
+
+            <div class="grupo">
+                <label>Benefícios Desejados:</label>
+                <input type="checkbox" id="vt" name="beneficios" value="vt">
+                <label for="vt" class="inline">Vale Transporte</label>
+                <input type="checkbox" id="vr" name="beneficios" value="vr">
+                <label for="vr" class="inline">Vale Refeição</label>
+            </div>
+
+            <div class="grupo">
+                <label for="cargo">Cargo Pretendido:</label>
+                <select id="cargo" name="cargo">
+                    <option value="dev">Desenvolvedor</option>
+                    <option value="suporte">Suporte Técnico</option>
+                    <option value="analista">Analista de Dados</option>
+                </select>
+            </div>
+
+            <div class="grupo">
+                <label for="comentario">Fale um pouco sobre você:</label>
+                <textarea id="comentario" name="comentario" rows="4" placeholder="Escreva aqui..."></textarea>
+            </div>
+
+            <!-- Input Oculto -->
+            <input type="hidden" name="codigo_sistema" value="VAGA-9988">
+
+            <div class="grupo">
+                <input type="button" value="Testar Clique" onclick="alert('Botão comum funcionando!')">
+            </div>
+
+            <div class="botoes">
+                <input type="submit" value="Enviar Cadastro">
+                <input type="reset" value="Limpar Campos">
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

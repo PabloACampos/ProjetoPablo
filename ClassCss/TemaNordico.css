@@ -1,0 +1,30 @@
+
+h1, h2 { color: #D4AF37;
+  
+    text-align: center;
+}
+
+p{color: #F5F5DC;}
+
+table {
+    table { width: 50%;}
+    tr:hover {background-color: rgb(4, 86, 36);}
+}
+
+th, td {
+  border-color: rgb(4, 86, 36);
+}
+
+body {
+ background-color: #D2B48C; 
+}
+
+.Origem {color: rgb(77, 57, 2);
+text-align: center;}
+
+#Blu {color: rgb(131, 70, 1)}
+
+.menu {
+  color: rgb(4, 86, 36);
+  text-align: left;
+} 

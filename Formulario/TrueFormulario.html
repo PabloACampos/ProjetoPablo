@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Recrutamento - Guilda MMORPG (Sem Fieldset)</title>
+    <link rel="stylesheet" href="EstiloMMORPG.css">
+</head>
+<body>
+
+    <h1>⚔️ Alistamento da Guilda ⚔️</h1>
+    <form action="#" method="POST">
+
+        <div class="form-section">
+            <h2>1. Identificação</h2>
+            
+            <div class="form-group">
+                <label for="nick">Nickname do Personagem:</label>
+                <input type="text" id="nick" name="nick" required placeholder="Digite seu nick...">
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-mail de Contato:</label>
+                <input type="email" id="email" name="email" required placeholder="seu@email.com">
+            </div>
+
+            <div class="form-group">
+                <label for="senha-painel">Senha:</label>
+                <input type="password" id="senha-painel" name="senha_painel" required>
+            </div>
+
+            <div class="form-group">
+                <label for="discord-tel">WhatsApp:</label>
+                <input type="tel" id="discord-tel" name="discord_tel" placeholder="(11) 98888-8888">
+            </div>
+
+            <div class="form-group">
+                <label for="perfil-url">Link do Perfil (Steam):</label>
+                <input type="url" id="perfil-url" name="perfil_url" placeholder="https://...">
+            </div>
+
+            <div class="form-group">
+                <label for="busca-item">Pesquisar Equipamento:</label>
+                <input type="search" id="busca-item" name="busca_item" placeholder="Digite o nome de uma arma...">
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h2>2. Atributos</h2>
+
+            <div class="form-group">
+                <label for="nivel">Nível Atual do Personagem:</label>
+                <input type="number" id="nivel" name="nivel" min="1" max="100" value="50">
+            </div>
+
+            <div class="form-group">
+                <label for="experiencia">Nível de Experiência em PvP (1 a 10):</label>
+                <input type="range" id="experiencia" name="experiencia" min="1" max="10" value="5">
+            </div>
+
+            <div class="form-group">
+                <label for="cor-manto">Cor Oficial do Manto:</label>
+                <input type="color" id="cor-manto" name="cor_manto" value="#16a34a">
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h2>3. Cronograma</h2>
+
+            <div class="form-group">
+                <label for="criacao">Data de Criação do Personagem:</label>
+                <input type="date" id="criacao" name="criacao">
+            </div>
+
+            <div class="form-group">
+                <label for="horario-online">Horário de Entrada:</label>
+                <input type="time" id="horario-online" name="horario_online" value="20:00">
+            </div>
+
+            <div class="form-group">
+                <label for="teste-pratico">Data e Hora do Teste:</label>
+                <input type="datetime-local" id="teste-pratico" name="teste_pratico">
+            </div>
+
+            <div class="form-group">
+                <label for="mes-inicio">Mês que Começou a Jogar:</label>
+                <input type="month" id="mes-inicio" name="mes_inicio">
+            </div>
+
+            <div class="form-group">
+                <label for="semana-ferias">Semana de Disponibilidade:</label>
+                <input type="week" id="semana-ferias" name="semana_ferias">
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h2>4. Função e Disponibilidade</h2>
+
+            <div class="form-group">
+                <label>Sua Classe Principal:</label>
+                <div class="inline-group">
+                    <label><input type="radio" name="classe" value="guerreiro" checked> Guerreiro</label>
+                    <label><input type="radio" name="classe" value="mago"> Mago</label>
+                    <label><input type="radio" name="classe" value="arqueiro"> Arqueiro</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Dias Disponíveis para Raid:</label>
+                <div class="inline-group">
+                    <label><input type="checkbox" name="dia" value="sexta"> Sexta</label>
+                    <label><input type="checkbox" name="dia" value="sabado"> Sábado</label>
+                    <label><input type="checkbox" name="dia" value="domingo"> Domingo</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="print-build">Print dos Equipamentos:</label>
+                <input type="file" id="print-build" name="print_build" accept="image/*">
+            </div>
+
+            <div class="form-group">
+                <label for="motivo">Por que quer entrar na guilda?</label>
+                <input type="text" id="motivo" name="motivo" placeholder="Escreva sua motivação...">
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h2>5. Envio</h2>
+
+            <input type="hidden" name="guild_id_secreto" value="GUILDA-VALKYRIE-99X">
+
+            <div class="form-group">
+                <input type="button" value="Testar Ping do Servidor" onclick="alert('Ping: 24ms (Verde e Vermelho ativo!)')">
+            </div>
+
+            <div class="btn-group">
+                <input type="submit" value="Enviar Alistamento">
+                <input type="reset" value="Limpar Tudo">
+            </div>
+        </div>
+
+    </form>
+
+</body>
+</html>
